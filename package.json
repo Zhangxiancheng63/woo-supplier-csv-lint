@@ -6,7 +6,7 @@
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "bin": {
-    "woo-supplier-csv-lint": "./dist/cli.js"
+    "woo-supplier-csv-lint": "dist/cli.js"
   },
   "files": [
     "dist",
