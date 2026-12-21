@@ -1,8 +1,11 @@
 # woo-supplier-csv-lint
 
+[![npm version](https://img.shields.io/npm/v/woo-supplier-csv-lint.svg)](https://www.npmjs.com/package/woo-supplier-csv-lint)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+
 Catch silent WooCommerce supplier CSV bugs locally in your terminal before running a store import.
 
-Zero runtime dependencies. Works directly via `npx` from GitHub with no setup.
+Zero runtime dependencies. Works directly via `npx` from npm with no setup.
 
 ## Why?
 
@@ -20,19 +23,19 @@ WooCommerce's built-in CSV importer silently turns subtle spreadsheet quirks int
 Run directly with `npx` (requires Node.js 18+):
 
 ```bash
-npx -y github:Zhangxiancheng63/woo-supplier-csv-lint supplier.csv
+npx -y woo-supplier-csv-lint supplier.csv
 ```
 
 Compare against your current WooCommerce product export to catch pack-size price jumps and Excel-stripped leading zeros:
 
 ```bash
-npx -y github:Zhangxiancheng63/woo-supplier-csv-lint supplier.csv --baseline woo-export.csv
+npx -y woo-supplier-csv-lint supplier.csv --baseline woo-export.csv
 ```
 
 Try it on the bundled example files:
 
 ```bash
-npx -y github:Zhangxiancheng63/woo-supplier-csv-lint examples/messy-supplier.csv --baseline examples/woo-baseline.csv
+npx -y woo-supplier-csv-lint examples/messy-supplier.csv --baseline examples/woo-baseline.csv
 ```
 
 ## CLI Usage
