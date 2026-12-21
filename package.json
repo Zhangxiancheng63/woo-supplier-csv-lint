@@ -1,0 +1,50 @@
+{
+  "name": "woo-supplier-csv-lint",
+  "version": "1.0.0",
+  "description": "Catch silent WooCommerce supplier CSV bugs (blank stock, European comma decimals, TBD prices, SKU mangling, and 3x pack-size price jumps) before importing.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "woo-supplier-csv-lint": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "woocommerce",
+    "csv",
+    "linter",
+    "supplier",
+    "ecommerce",
+    "wordpress",
+    "pricing",
+    "cli"
+  ],
+  "author": "LightKit Tools",
+  "license": "MIT",
+  "homepage": "https://lightkittools.site/priceguard/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Zhangxiancheng63/woo-supplier-csv-lint.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Zhangxiancheng63/woo-supplier-csv-lint/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  }
+}
